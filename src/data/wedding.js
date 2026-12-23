@@ -1,0 +1,106 @@
+export const GROOM = {
+  name: 'Đặng Minh Hà',
+  photo: 'https://junewedding.vn/uploads/6887ebeb-0578-4acd-9503-faedd1842836.jpg?v=2',
+  father: 'Đặng Minh Hùng',
+  mother: 'Nguyễn Thị Thu Nga',
+  address: 'thôn Thanh Mỹ, xã Tam Đồng, tỉnh Nghệ An',
+  bank: {
+    name: 'Vietcombank (VCB)',
+    account: '1030229500',
+    holder: 'DANG MINH HA',
+    qr: 'https://img.vietqr.io/image/970436-1030229500-compact2.png?amount=0&addInfo=Mung%20cuoi%20%C4%90%E1%BA%B7ng%20Minh%20H%C3%A0&accountName=DANG%20MINH%20HA',
+  },
+};
+
+export const BRIDE = {
+  name: 'Phạm Thị Lê Oanh',
+  photo: 'https://junewedding.vn/uploads/3b2b6698-3030-4257-a130-66798a3fbb6a.jpg?v=2',
+  father: 'Phạm Viết Diện',
+  mother: 'Bùi Thị Hương',
+  address: 'thôn Phong Trung, xã Cát Ngạn, tỉnh Nghệ An',
+  bank: {
+    name: 'VietinBank',
+    account: '104887372832',
+    holder: 'PHAM THI LE OANH',
+    qr: 'https://img.vietqr.io/image/970415-104887372832-compact2.png?amount=0&addInfo=Mung%20cuoi%20%C4%90%E1%BA%B7ng%20Minh%20H%C3%A0&accountName=PHAM%20THI%20LE%20OANH',
+  },
+};
+
+export const EVENTS = [
+  {
+    id: 'nha-trai',
+    title: 'Tiệc Nhà Trai',
+    time: '10:30',
+    date: '01 . 02 . 2027',
+    weekday: 'Thứ Hai',
+    lunar: '(Nhằm ngày 25 tháng 12 năm Bính Ngọ)',
+    venue: 'SÂN VẬN ĐỘNG THÔN THANH MỸ',
+    address: 'thôn Thanh Mỹ, xã Tam Đồng, tỉnh Nghệ An',
+    mapEmbed: 'https://maps.google.com/maps?q=R6C7%2BVWF%20S%C3%A2n%20v%E1%BA%ADn%20%C4%91%E1%BB%99ng%20Thanh%20M%E1%BB%B9%2C%20Tam%20%C4%90%E1%BB%93ng%2C%20Ngh%E1%BB%87%20An&t=&z=15&ie=UTF8&iwloc=&output=embed',
+    mapLink: 'https://www.google.com/maps/search/?api=1&query=R6C7%2BVWF%20S%C3%A2n%20v%E1%BA%ADn%20%C4%91%E1%BB%99ng%20Thanh%20M%E1%BB%B9%2C%20Tam%20%C4%90%E1%BB%93ng%2C%20Ngh%E1%BB%87%20An',
+  },
+  {
+    id: 'nha-gai',
+    title: 'Tiệc Nhà Gái',
+    time: '10:30',
+    date: '31 . 01 . 2027',
+    weekday: 'Chủ Nhật',
+    lunar: '',
+    venue: 'SÂN VẬN ĐỘNG',
+    address: 'thôn Phong Trung, xã Cát Ngạn, tỉnh Nghệ An',
+    mapEmbed: "https://maps.google.com/maps?q=18%C2%B051'31.4%22N%20105%C2%B015'15.9%22E&t=&z=15&ie=UTF8&iwloc=&output=embed",
+    mapLink: "https://www.google.com/maps/search/?api=1&query=18%C2%B051'31.4%22N%20105%C2%B015'15.9%22E",
+  },
+];
+
+export const CEREMONY = {
+  venue: 'SÂN VẬN ĐỘNG THÔN THANH MỸ',
+  address: 'thôn Thanh Mỹ, xã Tam Đồng, tỉnh Nghệ An',
+  time: '10:30',
+  weekday: 'Thứ Hai',
+  day: '01',
+  month: 'Tháng 2',
+  year: '2027',
+  lunar: '(Nhằm ngày 25 tháng 12 năm Bính Ngọ)',
+  mapEmbed: 'https://maps.google.com/maps?q=R6C7%2BVWF%20S%C3%A2n%20v%E1%BA%ADn%20%C4%91%E1%BB%99ng%20Thanh%20M%E1%BB%B9%2C%20Tam%20%C4%90%E1%BB%93ng%2C%20Ngh%E1%BB%87%20An&t=&z=15&ie=UTF8&iwloc=&output=embed',
+};
+
+export const PHOTOS = [
+  '2de0ebda-6673-4970-872f-7347b1419e9a',
+  '3b2b6698-3030-4257-a130-66798a3fbb6a',
+  'eaf5c037-10f2-45ad-9318-3142e762b94c',
+  '89aafe91-2c42-427a-b6b4-348fd01d4474',
+  'f8e8b715-1ac0-4c4a-be93-b34d64836be0',
+  'e26433ce-fa34-4224-8c74-410ab7fdba1e',
+  '3c7db8a7-0f8f-47c1-a456-adebcd1ec56d',
+  '84049f8e-e925-4245-ac94-8a26583ff972',
+  'de9f64e6-c82e-41f3-93c9-a9f259348620',
+  '76f4d141-dee1-435d-8816-7c111bc29eea',
+  '0a13ee52-5a79-449b-b5e6-e076fb00d0a7',
+  'd8be23c0-b74c-4216-8200-7a5f1b3d03bc',
+  '78d29da5-29aa-46c5-9eb6-6d8785b5132e',
+  '5fc4e29b-b063-426f-b6ec-256375ec50b5',
+  'ed6efd47-733a-4a92-a7f5-d1731216c826',
+  '15ef28d1-01f7-42b7-9944-0b2cd18d48d7',
+  '87343f21-2615-4e99-bf1f-69b5a6306bfd',
+  'f03af743-ceef-4a46-8883-dd88cd1ee860',
+  '0d6d95bf-00aa-4603-85d6-7f3f151269c9',
+  '6f95d8f3-1fbe-4dcb-a6ff-b3c4d1b6d737',
+  '61313732-8122-4070-9589-73b4008df037',
+  '09d17391-b8e5-4473-83d4-36a6129be49c',
+  'f222fe2c-7e3b-4c15-9788-81a62f68a54e',
+  '6d03457b-89c6-4b8e-aebf-e76b84a6b255',
+  'b1d44e5b-6f8a-4047-bf10-f2ec7dec5628',
+  '085310fb-ffec-4ac8-af39-63a667053cd5',
+  '1cc1db45-08d8-4708-81da-6e5a715dd334',
+  'e7b8fbc5-255a-485f-a2ac-f01d94748248',
+  '7938dd7a-2bb0-4e33-be6a-06d2b7b6e88c',
+  '171d2ca7-b42d-4cd2-ac2e-e76d492b7427',
+  '8fd2afe4-f242-43e1-ba26-f376c2d25e11',
+  'c9e676d1-3bac-445c-91a8-6c0b191ee4e8',
+  '7ba8aab9-c44c-450f-9b49-990fa0879ab9',
+  'd752d902-cc92-4141-ad75-5ba32b6a89c6',
+  'ba96e670-6c96-4221-a016-4e540cc293ea',
+].map((id) => `https://junewedding.vn/uploads/${id}.jpg?v=2`);
+
+export const MUSIC_URL = 'https://junewedding.vn/music/beautiful-in-white.mp3';
