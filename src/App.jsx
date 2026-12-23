@@ -69,21 +69,7 @@ export default function App() {
           <Invitation />
           <CeremonyDetails />
 
-          <section className="tt-section">
-            <div className="tt-section-header" data-reveal="true">
-              <div className="tt-diamond"><span></span></div>
-              <p className="tt-eyebrow">Our Album</p>
-              <h2 className="tt-section-title">Album Ảnh</h2>
-              <div className="tt-rule-wrap">
-                <span className="tt-rule" style={{ width: '2rem' }}></span>
-                <span className="tt-dot"></span>
-                <span className="tt-rule" style={{ width: '2rem' }}></span>
-              </div>
-            </div>
-            <div data-reveal="true">
-              <AlbumCarousel onOpenLightbox={openLightbox} />
-            </div>
-          </section>
+          <AlbumCarousel onOpenLightbox={openLightbox} />
 
           {EVENTS.map((event) => (
             <WeddingParty key={event.id} event={event} />
